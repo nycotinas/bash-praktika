@@ -25,8 +25,8 @@ if [[ "$atsakymas" != "taip" ]]; then
     exit 0
 fi
 
-if [[ -n "$1" ]]; then
-    zinute="$1"
+if [[ $# -gt 0 ]]; then
+    zinute="$*"
 else
     read -r -p "Įveskite commit žinutę: " zinute
 fi
