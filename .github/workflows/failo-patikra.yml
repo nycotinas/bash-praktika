@@ -1,0 +1,17 @@
+
+name: Failo patikra
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  testai:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Parsisiųsti repozitoriją
+        uses: actions/checkout@v6
+
+      - name: Paleisti failo patikros testus
+        run: ./failai/failo-patikra-testas.sh
