@@ -1,0 +1,28 @@
+name: Grandinė
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  testai:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Testai
+        run: |
+          echo "Vykdomi testai"
+          exit 1
+
+  surinkimas:
+    needs: testai
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Surinkimas pavyko"
+
+  diegimas:
+    needs: surinkimas
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Diegimas pavyko"
