@@ -1,0 +1,22 @@
+
+name: CI užduotis
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  testai:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Parsisiųsti repozitoriją
+        uses: actions/checkout@v6
+
+      - name: Prekių testai
+        run: ./prekes-testas.sh
+        working-directory: failai/prekes
+
+      - name: Vaisių testai
+        run: ./vaisiai-testas.sh
+        working-directory: failai/vaisiai
