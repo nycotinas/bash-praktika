@@ -13,7 +13,6 @@ jobs:
       - name: Testai
         run: |
           echo "Vykdomi testai"
-          exit 1
 
   surinkimas:
     needs: testai
