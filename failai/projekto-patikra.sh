@@ -9,7 +9,7 @@ APLANKAS="$1"
 FAILAS1="$2"
 FAILAS2="$3"
 
-if [ -d "$APLANKAS" ] && [ -f "$APLANKAS/$FAILAS1" ] && [ -f "$APLANKAS/nustatymai.txt" ]; then
+if [ -d "$APLANKAS" ] && [ -f "$APLANKAS/$FAILAS1" ] && [ -f "$APLANKAS/$FAILAS2" ]; then
     echo "Projektas paruoštas"
     exit 0
 else
