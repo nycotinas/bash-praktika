@@ -1,0 +1,20 @@
+name: Projekto patikra
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  testai:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Parsisiusti repozitorija
+        uses: actions/checkout@v6
+
+      - name: Paleisti projekto patikros testus
+        run: |
+          chmod +x failai/projekto-patikra.sh
+          chmod +x failai/projekto-patikra-testas.sh
+          cd failai
+          ./projekto-patikra-testas.sh
