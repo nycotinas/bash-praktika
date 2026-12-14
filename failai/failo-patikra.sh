@@ -2,8 +2,8 @@
 
 if [ -f "$1" ]; then
     echo "Failas yra"
-    exit 0
+    exit 1
 else
     echo "Failo nėra"
-    exit 1
+    exit 0
 fi
